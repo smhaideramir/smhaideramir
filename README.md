@@ -1,16 +1,32 @@
-## Hi there 👋
+# Syed Muhammad Haider Amir
 
-<!--
-**smhaideramir/smhaideramir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a B.Sc. Physics student at Leipzig University interested in experimental physics, atmospheric physics, scientific computing, data analysis, and laboratory-based research.
 
-Here are some ideas to get you started:
+I use this GitHub profile to document my programming projects, physics lab work, CAD certification, and scientific analysis practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+
+- Python for scientific data analysis
+- Physics lab report organization and reproducibility
+- Jupyter notebooks for plotting and fitting
+- GitHub as a research portfolio
+- Improving my coding and documentation skills
+
+## Featured repositories
+
+- [Lab Reports](https://github.com/smhaideramir/Lab-Reports)  
+  Selected physics lab reports with notebooks, plots, and documentation.
+
+- [Python Projects](https://github.com/smhaideramir/Python-Projects)  
+  Small Python projects built while learning programming and project structure.
+
+- [CAD Certification](https://github.com/smhaideramir/CAD-Certification)  
+  CAD certificate documentation and technical drawing portfolio.
+
+## Technical skills
+
+Python · Jupyter Notebook · NumPy · Matplotlib · LaTeX · GitHub · Basic SQL · Basic CAD · Scientific plotting · Data analysis
+
+## Interests
+
+Experimental physics · Atmospheric physics · Quantum mechanics · Solid-state physics · Remote sensing · Scientific computing
